@@ -1,9 +1,16 @@
-import React from 'react'
+// components/Navbar.jsx
+import React, { useContext } from 'react';
+import { UserContext } from '../UserContext';
 
-function Navbar()  {
+
+function Navbar() {
+  const username = useContext(UserContext);
+
   return (
-    <div>Navbar</div>
-  )
+    <nav className="p-4 bg-blue-400 text-white">
+      <h1>Welcome, {username}</h1>
+    </nav>
+  );
 }
 
 export default Navbar;
